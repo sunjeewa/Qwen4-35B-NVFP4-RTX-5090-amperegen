@@ -1,7 +1,7 @@
 {
   "id": "qwen4-rtx5090",
   "title": "Qwen4-35B-A3B NVFP4 + DFlash2 on RTX 5090 (32 GB)",
-  "amperegen_version": "0.4.1",
+  "amperegen_version": "0.5.3",
   "default_port": 8000,
   "model": {
     "family": "qwen4",
@@ -19,7 +19,7 @@
     "min_vram_gb": 32,
     "min_ram_gb": 32,
     "disk_gb": 50,
-    "driver": "NVIDIA Driver 570+ (CUDA bundled in amperegen full release)",
+    "driver": "Latest NVIDIA Driver (580+ on Windows / 570+ on Linux; CUDA + MSVC runtime bundled)",
     "vram_note": "23.8 GB weights in VRAM (PLE offloaded to 20.5 GB pinned host RAM) + 4 GB paged KV pool (~262K context)"
   },
   "args": [
